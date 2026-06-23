@@ -1,0 +1,6 @@
+pyannote.audio
+torch
+torchaudio
+soundfile
+librosa
+numpy
